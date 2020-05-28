@@ -1,1 +1,1 @@
-[WWW](http://peternovacek.com)
+[www](http://peternovacek.com)
